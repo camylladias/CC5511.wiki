@@ -1,1 +1,1 @@
-Aplicativo para conectar tutores de animais exóticos à veterinários especializados.
+![](https://www.imagemhost.com.br/images/2021/08/27/IpetDescricao.png)
