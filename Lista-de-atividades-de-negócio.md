@@ -1,4 +1,4 @@
-### Cliente/Tutor
+### Cliente
 ***
 * Realiza cadastro com seus dados de contato, forma de pagamento e informações sobre o animal de estimação.
 * Realiza agendamentos de consulta veterinária.
