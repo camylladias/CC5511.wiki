@@ -14,7 +14,7 @@
 * Se possui ação de atendimento gratuito (trabalho voluntário).
 
 
-### Administração
+### Administração do App
 ***
 * Gerenciamento do iPet Care (aplicação) como mediação entre tutores e clínicas veterinárias.
 * Recebe pagamento dos tutores e repassa para as clínicas.
