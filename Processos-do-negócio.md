@@ -2,14 +2,14 @@
 
 ***
 
-### Cadastro da Clínica Veterinária
+###Cadastro da Clínica Veterinária
 ![](https://www.imagemhost.com.br/images/2021/08/27/Cadastro-clinica-veterinaria-2.png)
 
 
 ***
 
 
-### Cadastro do Cliente
+###Cadastro do Cliente
 ![](https://www.imagemhost.com.br/images/2021/08/27/iPet-Care---Processos-do-Negocio-Page-2.png)
 
 
@@ -17,15 +17,30 @@
 
 
 
-### Agendamento de consulta veterinária
+###Agendamento de consulta veterinária
 
 ![](https://www.imagemhost.com.br/images/2021/08/27/iPet-Care---Processos-do-Negocio-Agendamento.png)
 
 ***
 
 
-### Atendimento de emergência
-tutor escolhe clinica mais proxima e que possui atendimento de emergência, escolhe opção de uber pet e pagamento pós atendimento.
+###Atendimento de emergência
 
-### Alteração/cancelamento do agendamento
-Cliente ou veterinário pode escolher opção de cancelamento ou alteração da consulta, o cliente ou veterinario será notificado e data mais próxima será recomendada através do aplicativo. 
+![](https://www.imagemhost.com.br/images/2021/08/27/iPet-Care---Processos-do-Negocio-Atendimento-de-Emergencia.png)
+
+***
+
+
+###Alteração Consulta - Cliente
+
+![](https://www.imagemhost.com.br/images/2021/08/27/iPet-Care---Processos-do-Negocio-Alteracao-cliente-1.png)
+
+***
+###Alteração Consulta - Clínica
+
+![](https://www.imagemhost.com.br/images/2021/08/27/iPet-Care---Processos-do-Negocio-Alteracao-clinica-1.png)
+
+***
+
+###Cancelamento do Agendamento - Cliente
+
