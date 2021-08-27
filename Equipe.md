@@ -1,9 +1,1 @@
-## Quem somos nós
-
-***
-
-### Camylla Dias
-Graduanda em Ciência da Computação pela FEI
-
-### Marcella Costa
-19 anos, graduanda em Ciência da Computação pela FEI, trainee atuando como Desenvolvedora Salesforce na empresa Wipro.
+![](https://www.imagemhost.com.br/images/2021/08/27/IpetDescricao-1.png)
