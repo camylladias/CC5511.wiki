@@ -18,7 +18,11 @@
 
 
 ### Agendamento de consulta veterinária
-agendamento da consulta, escolha de pagamento presencial ou online, se vai até a clinica, home care ou online
+
+![](https://www.imagemhost.com.br/images/2021/08/27/iPet-Care---Processos-do-Negocio-Agendamento.png)
+
+***
+
 
 ### Atendimento de emergência
 tutor escolhe clinica mais proxima e que possui atendimento de emergência, escolhe opção de uber pet e pagamento pós atendimento.
