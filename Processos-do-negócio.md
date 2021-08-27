@@ -1,7 +1,13 @@
 # _**Em construção!**_
 
+***
+
 ### Cadastro de clínica veterinária
-dados da clinica, dados dos veterinarios com especializações e formas de pagamento, se atende emergência ou não
+![](https://www.imagemhost.com.br/images/2021/08/27/Cadastro-clinica-veterinaria-2.png)
+
+
+***
+
 
 ### Cadastro de cliente/tutor
 dados do tutor, dados do animal de estimação, formas de pagamento
