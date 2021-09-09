@@ -10,6 +10,5 @@
 
 **Protótipos**
 * [Cadastro Clínica Veterinária (Desktop)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela---Cadastro-Cl%C3%ADnica-Veterin%C3%A1ria-(Desktop))
-* [Cancela Consulta Clínica Veterinária (Desktop)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela---Cancela-Consulta-Cl%C3%ADnica-Veterin%C3%A1ria-(Desktop))
 * [Cadastro Cliente (Android)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela-Cadastro-de-Cliente-(Android))
 * [Agendamento de Consulta (Android)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela-Agendamento-de-Consulta)
