@@ -1,4 +1,4 @@
-### O tutor tem a opção de fazer o cadastro no menu superior direito.
+O tutor tem a opção de fazer o cadastro no menu superior direito.
 
 ***
 
