@@ -4,7 +4,6 @@
 * [Equipe](https://github.com/xcalidi/iPet-Care/wiki/Equipe)
 * [Lista de atividades de negócio](https://github.com/xcalidi/iPet-Care/wiki/Lista-de-atividades-de-neg%C3%B3cio)
 * [Processos do negócio](https://github.com/xcalidi/iPet-Care/wiki/Processos-do-neg%C3%B3cio)
-* [Vídeo](https://github.com/xcalidi/iPet-Care/wiki/V%C3%ADdeo-Institucional)
 
 ***
 
