@@ -1,6 +1,7 @@
 Nome: Camylla Dias
 RA: 22.217.005-2
 
+A clínica tem a opção de fazer o cadastro na navbar superior do site
 ***
 ### Tela Cadastro da Clínica Veterinária
 
