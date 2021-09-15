@@ -15,7 +15,9 @@ Para alterar a data de consulta, o tutor deve clicar na consulta que deseja para
 
 [![12apagina.png](https://i.postimg.cc/T30zQM0M/12apagina.png)](https://postimg.cc/k2VYXHLf)
 
-Logo após selecionar, o sistema irá fazer uma análise para checar se o tutor necessita pagar algum tipo de multa, caso haja necessidade ele será redirecionado para a página de pagamento de multa, caso não, ele irá para a página final.
+Se o tutor confirmar que deseja cancelar a consulta, o sistema irá fazer uma análise para checar se o mesmo necessita pagar algum tipo de multa, caso haja necessidade ele será redirecionado para a página de pagamento de multa, caso não, ele irá para a página final.
 
 [![13apagina.png](https://i.postimg.cc/DzDYY2bD/13apagina.png)](https://postimg.cc/FfyZYXpg)
+
+
 
