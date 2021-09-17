@@ -13,6 +13,7 @@ Diretrizes:
 (e) papéis: ser um cliente (não a ação) ele pode usar o software para realizar uma consulta -> é um caso de uso
 
 Casos de Uso:
+
 (a)
 - tutor: consultar o pet na clínica veterinária
 - veterinário (clínica): realizar o atendimento veterinário
