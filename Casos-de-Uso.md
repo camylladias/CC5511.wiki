@@ -27,4 +27,6 @@ google maps
 
 (c) Sim, todos os atores devem ser notificados quando o aplicativo fica fora do ar/em manutenção.
 
-(d) 
+(d) O ator precisa ser informado sobre certas ocorrências no sistema?
+
+(e) Quais são os processos de negócio envolvidos no domínio do problema?
