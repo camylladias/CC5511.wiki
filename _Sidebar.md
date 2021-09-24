@@ -19,5 +19,6 @@
 
 ***
 
-**Casos de Uso**
-* [Diretrizes, atores](https://github.com/xcalidi/iPet-Care/wiki/Casos-de-Uso)
+**Diagramas**
+* [Diretrizes, atores](https://github.com/xcalidi/iPet-Care/wiki/Diretrizes)
+* [Casos de Uso](https://github.com/xcalidi/iPet-Care/wiki/Casos--do-Uso)
