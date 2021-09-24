@@ -20,5 +20,9 @@
 ***
 
 **Diagramas**
-* [Diretrizes, atores](https://github.com/xcalidi/iPet-Care/wiki/Diretrizes)
+* [Diretrizes](https://github.com/xcalidi/iPet-Care/wiki/Diretrizes)
 * [Casos de Uso](https://github.com/xcalidi/iPet-Care/wiki/Casos-de-Uso)
+
+**Diagramas de Sequência**
+*[Agendar Consulta](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Agendar-Consulta)
+*[Consultar Agenda](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Consultar-Agenda)
