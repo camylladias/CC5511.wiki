@@ -19,20 +19,12 @@
 
 ***
 
-**Diagrama dos Caso de Uso**
+**Diagramas**
 * [Diretrizes](https://github.com/xcalidi/iPet-Care/wiki/Diretrizes)
 * [Casos de Uso](https://github.com/xcalidi/iPet-Care/wiki/Casos-de-Uso)
-
-***
-
-**Diagramas de Sequência**
-* [Agendar Consulta](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Agendar-Consulta)
-* [Consultar Agenda](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Consultar-Agenda)
-
-***
-
-**Diagramas de Classe**
-* [loading](https://github.com/xcalidi/iPet-Care/wiki/Diagramas-de-Classe)
+* [de Sequência: Agendar Consulta](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Agendar-Consulta)
+* [de Sequência: Consultar Agenda](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Consultar-Agenda)
+* [de Classe: loading](https://github.com/xcalidi/iPet-Care/wiki/Diagramas-de-Classe)
 
 ***
 
