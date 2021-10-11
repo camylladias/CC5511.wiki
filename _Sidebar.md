@@ -27,4 +27,4 @@
 ***
 
 **Especificações**
-* [loading](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%B5es)
+* [Alteração data de consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Altera%C3%A7%C3%A3o-data-da-consulta
