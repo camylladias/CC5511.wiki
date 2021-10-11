@@ -19,14 +19,18 @@
 
 ***
 
-**Diagramas**
+**Diagrama caso de uso**
 * [Casos de Uso](https://github.com/xcalidi/iPet-Care/wiki/Casos-de-Uso)
-* [de Sequência: Agendar Consulta](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Agendar-Consulta)
-* [de Sequência: Consultar Agenda](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Consultar-Agenda)
 
 ***
 
 **Especificações**
 * [Agendamento de consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Agendamento-de-Consulta)
 * [Alteração data da consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Altera%C3%A7%C3%A3o-data-da-consulta)
+
+***
+
+**Diagramas de Sequência**
+* [Agendar Consulta](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Agendar-Consulta)
+* [Consultar Agenda](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Consultar-Agenda)
 
