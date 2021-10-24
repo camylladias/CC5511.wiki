@@ -42,8 +42,9 @@ Possui as informações do animal de estimação que deve ser consultado.
 
 
 ### Classe Veterinário
-Informações sobre o/a Veterinário(a) Responsável da clínica. É classe-filha da classe-mãe Pessoa.
+Informações sobre o(a) Veterinário(a) Responsável da clínica. É classe-filha da classe-mãe Pessoa.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
 |  crmv |  Conselho Regional de Medicina Veterinária |
+|  formacao |  Formação acadêmica do(a) responsável técnico(a) |
