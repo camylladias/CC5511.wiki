@@ -19,11 +19,10 @@ A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores
 |  senha |  senha de cadastro do sistema |
 
 
-### Classe Pessoa
-A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores e clínica veterinária
+### Classe Tutor
+Classe filha da classe-mãe Pessoa, herda os atributos.
+
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
-|  Nome |  Nome completo |
-|  Endereço |  Endereço completo |
-|  Dados_bancarios |  Dados bancários para pagamento/recebimento das consultas|
+|  - |  - |
 
