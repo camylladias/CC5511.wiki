@@ -9,6 +9,7 @@
 
 ### Classe Pessoa
 A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores e clínica veterinária
+
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
 |  nome |  Nome completo |
@@ -25,4 +26,17 @@ Classe filha da classe-mãe Pessoa, herda os atributos.
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
 |  - |  - |
+
+
+### Classe Pet
+Possui as informações do animal de estimação que deve ser consultado.
+
+| Atributos |  Descrição  |
+| ------------------- | ------------------- |
+|  nome |  Nome completo |
+|  raca_espc |  Raça ou espécie do animal de estimação |
+|  idade |  Idade do animal de estimação |
+|  peso |  Peso atual do animal de estimação |
+|  genero |  Sexo do animal de estimação |
+|  id_vacinacao |  Id da carteirinha de vacinação do animal (caso tenha) |
 
