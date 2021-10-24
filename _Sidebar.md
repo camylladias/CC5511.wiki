@@ -19,8 +19,9 @@
 
 ***
 
-**Diagrama caso de uso**
+**Diagramas**
 * [Casos de Uso](https://github.com/xcalidi/iPet-Care/wiki/Casos-de-Uso)
+* [Classes de Domínio ](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Dom%C3%ADnio)
 
 ***
 
@@ -29,8 +30,4 @@
 * [Alteração data da consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Altera%C3%A7%C3%A3o-data-da-consulta)
 
 ***
-
-**Diagramas de Sequência**
-* [Agendar Consulta](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Agendar-Consulta)
-* [Consultar Agenda](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Sequ%C3%AAncia:-Consultar-Agenda)
 
