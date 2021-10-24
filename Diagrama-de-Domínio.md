@@ -1,14 +1,17 @@
-###  Diagrama de Classes de Domínio
+#  Diagrama de Classes de Domínio
 
 ***
 
 [![Untitled-Diagram-drawio.png](https://i.postimg.cc/FH4yNXzX/Untitled-Diagram-drawio.png)](https://postimg.cc/Mv9Mm419)
 
 ***
-### Dicionário 
+## Dicionário 
 
-
-| teste  |  Segundo cabeçalho  |
+### Classe Pessoa
+A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores e clínica veterinária
+| Atributos |  Descrição  |
 | ------------------- | ------------------- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  Nome |  Nome completo |
+|  Endereço |  Endereço completo |
+|  Dados_bancarios |  Dados bancários para pagamento/recebimento das consultas|
+
