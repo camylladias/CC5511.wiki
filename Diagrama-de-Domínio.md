@@ -21,7 +21,7 @@ A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores
 
 
 ### Classe Tutor
-Classe filha da classe-mãe Pessoa, herda os atributos.
+É classe-filha da classe-mãe Pessoa, herda os atributos.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
@@ -40,3 +40,10 @@ Possui as informações do animal de estimação que deve ser consultado.
 |  genero |  Sexo do animal de estimação |
 |  id_vacinacao |  Id da carteirinha de vacinação do animal (caso tenha) |
 
+
+### Classe Veterinário
+Informações sobre o/a Veterinário(a) Responsável da clínica. É classe-filha da classe-mãe Pessoa.
+
+| Atributos |  Descrição  |
+| ------------------- | ------------------- |
+|  crmv |  Conselho Regional de Medicina Veterinária |
