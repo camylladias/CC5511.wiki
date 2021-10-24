@@ -34,7 +34,7 @@ Possui as informações do animal de estimação que deve ser consultado.
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
 |  nome |  Nome completo |
-|  raca_espc |  Raça ou espécie do animal de estimação |
+|  raca_especie |  Raça ou espécie do animal de estimação |
 |  idade |  Idade do animal de estimação |
 |  peso |  Peso atual do animal de estimação |
 |  genero |  Sexo do animal de estimação |
@@ -57,5 +57,8 @@ Informações cadastrais da clínica veterinária
 | ------------------- | ------------------- |
 |  razao_social |  Razão social da clínica veterinária |
 |  cnpj |  Cadastro Nacional da Pessoa Jurídica da clínica veterinária |
+|  endereco |  Endereco completo |
 |  especialidade |  Especialidades de atendimento da clínica |
-|  espécies atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
+|  especies_atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
+|  site |  Link para site externo/redes sociais da clínica veterinária (caso tenha) |
+
