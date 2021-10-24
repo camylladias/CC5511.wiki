@@ -48,3 +48,14 @@ Informações sobre o(a) Veterinário(a) Responsável da clínica. É classe-fil
 | ------------------- | ------------------- |
 |  crmv |  Conselho Regional de Medicina Veterinária |
 |  formacao |  Formação acadêmica do(a) responsável técnico(a) |
+
+
+### Classe Clínica
+Informações cadastrais da clínica veterinária
+
+| Atributos |  Descrição  |
+| ------------------- | ------------------- |
+|  razao_social |  Razão social da clínica veterinária |
+|  cnpj |  Cadastro Nacional da Pessoa Jurídica da clínica veterinária |
+|  especialidade |  Especialidades de atendimento da clínica |
+|  espécies atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
