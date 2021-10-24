@@ -15,7 +15,8 @@ A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores
 |  endereco |  Endereço completo |
 |  dados_bancarios |  Dados bancários para pagamento/recebimento das consultas|
 |  telefone |  Telefone de contato |
-|  email |  Dados bancários para pagamento/recebimento das consultas|
+|  email |  Email de cadastro e comunicação entre os atores |
+|  senha |  senha de cadastro do sistema |
 
 
 ### Classe Pessoa
