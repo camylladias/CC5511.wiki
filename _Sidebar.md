@@ -29,5 +29,4 @@
 * [Agendamento de consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Agendamento-de-Consulta)
 * [Alteração data da consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Altera%C3%A7%C3%A3o-data-da-consulta)
 
-***
 
