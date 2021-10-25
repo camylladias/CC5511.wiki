@@ -61,4 +61,18 @@ Informações cadastrais da clínica veterinária
 |  especialidade |  Especialidades de atendimento da clínica |
 |  especies_atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
 |  site |  Link para site externo/redes sociais da clínica veterinária (caso tenha) |
+| obs_adicionais | Informações adicionais (caso tenha) |
 
+
+### Classe Agendamento
+Informações para agendamento das consultas veterinárias.
+
+| Atributos |  Descrição  |
+| ------------------- | ------------------- |
+|  razao_consulta |  Motivação para agendamento da consulta veterinária |
+|  cons_pet |  Nome do Pet pré-cadastrado |
+|  localidade|  Endereco completo pré-cadastrado |
+|  especialidade |  Especialidades de atendimento da clínica |
+|  especies_atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
+|  site |  Link para site externo/redes sociais da clínica veterinária (caso tenha) |
+| obs_adicionais | Informações adicionais (caso tenha) |
