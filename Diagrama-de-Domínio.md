@@ -89,7 +89,6 @@ Informações da consulta que o(a) veterinário(a) realizará.
 
 
 ### Classe Pagamento
-Informações da consulta que o(a) veterinário(a) realizará.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
@@ -98,7 +97,6 @@ Informações da consulta que o(a) veterinário(a) realizará.
 
 
 ### Classe Multa
-Informações da consulta que o(a) veterinário(a) realizará.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
@@ -106,7 +104,6 @@ Informações da consulta que o(a) veterinário(a) realizará.
 
 
 ### Classe Reembolso
-Informações da consulta que o(a) veterinário(a) realizará.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
