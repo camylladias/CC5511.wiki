@@ -21,7 +21,7 @@
 
 **Diagramas**
 * [Casos de Uso](https://github.com/xcalidi/iPet-Care/wiki/Casos-de-Uso)
-* [Diagrama de Domínio + Classes ](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Dom%C3%ADnio)
+* [Diagrama de Domínio + Dicionário ](https://github.com/xcalidi/iPet-Care/wiki/Diagrama-de-Dom%C3%ADnio)
 
 ***
 
