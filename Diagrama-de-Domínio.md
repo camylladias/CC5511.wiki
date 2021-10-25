@@ -89,6 +89,7 @@ Informações da consulta que o(a) veterinário(a) realizará.
 
 
 ### Classe Pagamento
+Informações de pagamento da consulta.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
@@ -97,14 +98,14 @@ Informações da consulta que o(a) veterinário(a) realizará.
 
 
 ### Classe Multa
-
+Pagamento de multa pelo Tutor quando há cancelamento fora do prazo informado.
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
 |  valor |  Valor da multa pelo cancelamento de consulta |
 
 
 ### Classe Reembolso
-
+Reembolso feito pela clínica quando há cancelamento de consulta veterinária.
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
 |  valor |  Valor da consulta recebido de volta |
