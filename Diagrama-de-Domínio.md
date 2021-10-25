@@ -77,3 +77,15 @@ Informações para agendamento das consultas veterinárias.
 |  hora |  Horário da consulta veterinária |
 | valor | Valor total à ser pago pela consulta |
 | form_pagamento | Informação de pagamento pré-cadastrado |
+
+
+### Classe Consulta
+Informações da consulta que o(a) veterinário(a) realizará.
+
+| Atributos |  Descrição  |
+| ------------------- | ------------------- |
+|  data |  Data disponível para consulta veterinária |
+|  localidade|  Endereco completo pré-cadastrado |
+|  hora |  Horário da consulta veterinária |
+
+
