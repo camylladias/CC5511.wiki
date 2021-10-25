@@ -12,12 +12,14 @@ A Classe Pessoa é a classe-mãe abstrata de todos os atores do sistema: tutores
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
+|  cpf |  Número do cadastro de pessoa física |
 |  nome |  Nome completo |
+|  data_nasc |  Data de nascimento |
 |  endereco |  Endereço completo |
-|  dados_bancarios |  Dados bancários para pagamento/recebimento das consultas|
 |  telefone |  Telefone de contato |
 |  email |  Email de cadastro e comunicação entre os atores |
 |  senha |  senha de cadastro do sistema |
+|  dados_bancarios |  Dados bancários para pagamento/recebimento das consultas|
 
 
 ### Classe Tutor
@@ -33,12 +35,12 @@ Possui as informações do animal de estimação que deve ser consultado.
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
+|  id_vacinacao |  Id da carteirinha de vacinação do animal (caso tenha) |
 |  nome |  Nome completo |
 |  raca_especie |  Raça ou espécie do animal de estimação |
 |  idade |  Idade do animal de estimação |
 |  peso |  Peso atual do animal de estimação |
 |  genero |  Sexo do animal de estimação |
-|  id_vacinacao |  Id da carteirinha de vacinação do animal (caso tenha) |
 
 
 ### Classe Veterinário
@@ -55,11 +57,12 @@ Informações cadastrais da clínica veterinária
 
 | Atributos |  Descrição  |
 | ------------------- | ------------------- |
-|  razao_social |  Razão social da clínica veterinária |
 |  cnpj |  Cadastro Nacional da Pessoa Jurídica da clínica veterinária |
 |  endereco |  Endereco completo |
-|  especialidade |  Especialidades de atendimento da clínica |
+|  razao_social |  Razão social da clínica veterinária |
 |  especies_atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
+| dados_bancarios | Dados bancários para recebimento do valor da consulta |
+|  especialidade |  Especialidades de atendimento da clínica |
 |  site |  Link para site externo/redes sociais da clínica veterinária (caso tenha) |
 | obs_adicionais | Informações adicionais (caso tenha) |
 
