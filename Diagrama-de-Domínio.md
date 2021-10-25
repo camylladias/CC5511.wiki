@@ -72,7 +72,8 @@ Informações para agendamento das consultas veterinárias.
 |  razao_consulta |  Motivação para agendamento da consulta veterinária |
 |  cons_pet |  Nome do Pet pré-cadastrado |
 |  localidade|  Endereco completo pré-cadastrado |
-|  especialidade |  Especialidades de atendimento da clínica |
-|  especies_atendidas |  Espécies que podem ser atendidas na clínica (opcional) |
-|  site |  Link para site externo/redes sociais da clínica veterinária (caso tenha) |
-| obs_adicionais | Informações adicionais (caso tenha) |
+|  clinica |  Clínica pré-cadastrada |
+|  data |  Data disponível para consulta veterinária |
+|  hora |  Horário da consulta veterinária |
+| valor | Valor total à ser pago pela consulta |
+| form_pagamento | Informação de pagamento pré-cadastrado |
