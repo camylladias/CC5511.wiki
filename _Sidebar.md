@@ -26,7 +26,7 @@
 
 **Especificações**
 * [Agendamento de Consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Agendamento-de-Consulta)
-* [Alteração Data da Consulta](https://github.com/xcalidi/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Altera%C3%A7%C3%A3o-data-da-consulta)
+* [Alteração Data da Consulta](https://github.com/camylladias/iPet-Care/wiki/Especifica%C3%A7%C3%A3o-de-Uso-%7C-Altera%C3%A7%C3%A3o-data-da-consulta-)
 
 ***
 **Sequência de Casos de Uso**
