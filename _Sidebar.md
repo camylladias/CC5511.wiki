@@ -30,4 +30,4 @@
 
 ***
 **Sequência de Casos de Uso**
-* [Agendamento de Consulta](https://github.com/xcalidi/iPet-Care/wiki/Sequ%C3%AAncia-de-Casos-de-Uso:-Agendamento-de-Consulta)
+* [Agendamento de Consulta](https://github.com/camylladias/iPet-Care/wiki/Sequ%C3%AAncia-de-Casos-de-Uso:-Agendamento-de-Consulta-)
