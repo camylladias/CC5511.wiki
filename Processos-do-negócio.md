@@ -24,7 +24,7 @@
 
 ### Atendimento de emergência
 
-![](https://www.imagemhost.com.br/images/2021/09/09/iPet-Care---Processos-do-Negocio-Emergencia.drawio.png)
+![](https://github.com/camylladias/iPet-Care/blob/main/atendimento-de-emergencia.png?raw=true)
 
 ***
 
@@ -36,7 +36,7 @@
 ***
 ### Alteração Consulta - Clínica
 
-![](https://www.imagemhost.com.br/images/2021/09/09/iPet-Care---Processos-do-Negocio-Alteracao-clinica.drawio.png)
+![](https://user-images.githubusercontent.com/37374749/184965964-d622cb52-e19e-450d-9042-948946fac469.png)
 
 ***
 
