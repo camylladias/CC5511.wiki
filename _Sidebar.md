@@ -7,9 +7,12 @@
 ***
 
 **Protótipos**
+<br><br>_Clínica Veterinária_
 * [Cadastro Clínica Veterinária (Desktop)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela---Cadastro-Cl%C3%ADnica-Veterin%C3%A1ria-(Desktop))
 * [Alteração de Consulta (Desktop)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-Altera%C3%A7%C3%A3o-da-Data-de-Consulta-pela-Cl%C3%ADnica-(Desktop))
 * [Cancelamento de Consulta (Desktop)](https://github.com/xcalidi/iPet-Care/wiki/Prot%C3%B3tipo-Cancelamento-De-Consulta-pela-Cl%C3%ADnica-(Desktop))
+
+<br><br>_Tutor_
 * [Cadastro Cliente (Android)](https://github.com/camylladias/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela-Cadastro-de-Cliente-(Android)--)
 * [Agendamento de Consulta (Android)](https://github.com/camylladias/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela-Agendamento-de-Consulta-(Android)--)
 * [Atendimento de Emergência (Android)](https://github.com/camylladias/iPet-Care/wiki/Prot%C3%B3tipo-de-Tela-Atendimento-de-Emerg%C3%AAncia-(Android)-)
